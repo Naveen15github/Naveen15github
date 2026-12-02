@@ -29,6 +29,8 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" height="45" alt="prometheus logo"  />
   <img width="12" />
+  <img src="https://cdn.simpleicons.org/datadog/632CA6" height="45" alt="datadog logo" />
+  <img width="12" />
 </div>
 
 ###
@@ -38,10 +40,10 @@
 ###
 
 <h5 align="left">
-  I'm Naveen, passionate about Cloud, DevOps and AI.<br>
-  I work with AWS, Azure, Python and Linux to build, automate, and solve problems that actually matter.<br><br>
-  AI is where I'm doubling down right now - exploring how large language models and cloud-native architectures come together to build the next generation of intelligent systems.<br><br>
-  I'm not just learning the tools. I'm learning how to think like an engineer - curious, hands-on, and always pushing forward.<br><br>
+  Working in the DevOps, AI and Cloud space, I'm passionate about building, automating and solving real-world problems.<br>
+  I work with AWS, Azure, Terraform, Docker, Kubernetes, Python and Linux, focusing on cloud infrastructure, CI/CD, automation and observability.<br><br>
+  I'm also exploring Large Language Models (LLMs), AI Agents and cloud-native architectures to understand how AI and Cloud technologies come together to build intelligent systems.<br><br>
+  I believe in learning by doing, experimenting with new technologies and developing the mindset to think like an engineer - curious, hands-on and always growing.<br><br>
 </h5>
 
 ###
@@ -89,6 +91,7 @@
       <img src="https://skillicons.dev/icons?i=githubactions" height="45" alt="github actions" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="45" alt="grafana" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" height="45" alt="prometheus" />
+      <img src="https://cdn.simpleicons.org/datadog/632CA6" height="45" alt="datadog" />
     </td>
   </tr>
   <tr>
@@ -101,6 +104,13 @@
     </td>
   </tr>
 </table>
+
+<a href="https://certdirectory.io/profile/naveen-g?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/naveen-g.svg?style=card&theme=dark">
+    <img alt="Naveen G on CertDirectory" src="https://certdirectory.io/badge/naveen-g.svg?style=card">
+  </picture>
+</a>
 
 ###
 
